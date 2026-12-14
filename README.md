@@ -31,13 +31,6 @@ The notebooks were written for Google Colab. Open one there and run the cells fr
 - **Labs 4, 5, 7, 8 and 9** download their own datasets.
 - **Lab 6** needs three files saved by Lab 5: `kws_int8.tflite`, `kws_config.json` and `kws_bench_clips.npz`.
 
-## Known limits
-
-- Lab 1's friction estimate is not usable, because the signal had already settled at the chosen slide time.
-- Lab 6 and Lab 7 phone tests are incomplete and are not counted as results.
-- Labs 8 and 9 prepare files for the ESP32. Speed, memory use and accuracy on the board were not measured.
-- Latency figures come from a computer and do not represent a microcontroller.
-
 ## Tools
 
 Python, TensorFlow and Keras, TensorFlow Lite, TensorFlow Model Optimization, scikit-learn, OpenCV, phyphox, Arduino IDE for the ESP32 sketch.
